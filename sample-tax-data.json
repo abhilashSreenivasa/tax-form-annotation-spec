@@ -1,0 +1,13 @@
+{
+  "taxpayer": {
+    "name": { "first": "John", "last": "Smith" },
+    "ssn": "123-45-6789"
+  },
+  "filingStatus": "single",
+  "income": {
+    "wages": 75000.0,
+    "interest": 250.5,
+    "dividends": 500.0,
+    "total": 75750.5
+  }
+}

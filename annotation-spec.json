@@ -1,0 +1,87 @@
+{
+  "formId": "1040",
+  "taxYear": 2024,
+
+  "coordinateSystem": {
+    "origin": "top-left",
+    "unit": "points",
+    "note": "1 point = 1/72 inch, standard PDF coordinate system"
+  },
+
+  "fields": [
+    {
+      "id": "first_name",
+      "type": "text",
+      "box": { "x": 72, "y": 144, "width": 180, "height": 18 },
+      "format": {
+        "font": "Courier",
+        "size": 10,
+        "align": "left",
+        "transform": "uppercase"
+      },
+      "dataPath": "taxpayer.name.first"
+    },
+
+    {
+      "id": "last_name",
+      "type": "text",
+      "box": { "x": 260, "y": 144, "width": 200, "height": 18 },
+      "format": {
+        "font": "Courier",
+        "size": 10,
+        "align": "left",
+        "transform": "uppercase"
+      },
+      "dataPath": "taxpayer.name.last"
+    },
+
+    {
+      "id": "ssn",
+      "type": "text",
+      "box": { "x": 470, "y": 144, "width": 100, "height": 18 },
+      "format": {
+        "font": "Courier",
+        "size": 10,
+        "align": "center",
+        "mask": "XXX-XX-XXXX"
+      },
+      "dataPath": "taxpayer.ssn"
+    },
+
+    {
+      "id": "filing_single",
+      "type": "checkbox",
+      "box": { "x": 80, "y": 200, "width": 12, "height": 12 },
+      "format": { "mark": "X" },
+      "dataPath": "filingStatus",
+      "condition": { "equals": "single" }
+    },
+
+    {
+      "id": "wages",
+      "type": "currency",
+      "box": { "x": 450, "y": 300, "width": 120, "height": 18 },
+      "format": {
+        "font": "Courier",
+        "size": 10,
+        "align": "right",
+        "pattern": "#,##0.00"
+      },
+      "dataPath": "income.wages"
+    },
+
+    {
+      "id": "total_income",
+      "type": "currency",
+      "box": { "x": 450, "y": 450, "width": 120, "height": 18 },
+      "format": {
+        "font": "Courier",
+        "size": 11,
+        "align": "right",
+        "pattern": "#,##0.00",
+        "bold": true
+      },
+      "dataPath": "income.total"
+    }
+  ]
+}
