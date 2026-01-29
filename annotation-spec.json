@@ -1,6 +1,6 @@
 {
   "formId": "1040",
-  "taxYear": 2024,
+  "taxYear": 2025,
 
   "coordinateSystem": {
     "origin": "top-left",
@@ -12,6 +12,7 @@
     {
       "id": "first_name",
       "type": "text",
+      "page": 1,
       "box": { "x": 72, "y": 144, "width": 180, "height": 18 },
       "format": {
         "font": "Courier",
@@ -25,6 +26,7 @@
     {
       "id": "last_name",
       "type": "text",
+      "page": 1,
       "box": { "x": 260, "y": 144, "width": 200, "height": 18 },
       "format": {
         "font": "Courier",
@@ -38,6 +40,7 @@
     {
       "id": "ssn",
       "type": "text",
+      "page": 1,
       "box": { "x": 470, "y": 144, "width": 100, "height": 18 },
       "format": {
         "font": "Courier",
@@ -51,6 +54,7 @@
     {
       "id": "filing_single",
       "type": "checkbox",
+      "page": 1,
       "box": { "x": 80, "y": 200, "width": 12, "height": 12 },
       "format": { "mark": "X" },
       "dataPath": "filingStatus",
@@ -60,6 +64,7 @@
     {
       "id": "wages",
       "type": "currency",
+      "page": 1,
       "box": { "x": 450, "y": 300, "width": 120, "height": 18 },
       "format": {
         "font": "Courier",
@@ -73,6 +78,7 @@
     {
       "id": "total_income",
       "type": "currency",
+      "page": 1,
       "box": { "x": 450, "y": 450, "width": 120, "height": 18 },
       "format": {
         "font": "Courier",
